@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[43,)"
+license="MIT"
+
+[[dependencies.tocologin]]
+    modId="forge"
+    mandatory=true
+    versionRange="[43,)"
+    ordering="NONE"
+    side="SERVER"
+
+[[dependencies.tocologin]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.19.2,1.20)"
+    ordering="NONE"
+    side="SERVER"
+
+[[mods]]
+    modId="tocologin"
+    version="1.0.0"
+    displayName="TocoloGin"
+    displayTest="IGNORE_ALL_VERSION"
+    description="Mod đăng nhập cho server Minecraft 1.19.2 - Chỉ cần cài phía server"
+    authors="TOCOLATE"
